@@ -1,4 +1,5 @@
 import React, { useMemo, useState } from "react";
+import SupabaseStatusPanel from "../components/SupabaseStatusPanel.jsx";
 
 function getSizeLabel(data) {
   const text = JSON.stringify(data);
@@ -258,6 +259,7 @@ export default function SettingsPage({
           </section>
         </aside>
       </div>
+          <SupabaseStatusPanel />
     </main>
   );
 }

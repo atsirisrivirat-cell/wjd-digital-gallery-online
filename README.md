@@ -2033,3 +2033,74 @@ npm run dev
 - สอนสร้าง Supabase Project แบบคุยกัน
 - สอนรัน SQL draft
 - สอนหา Project URL และ anon key
+
+## v2.2.0 — Supabase Setup Step-by-Step Guide
+
+อัปเดตในเวอร์ชันนี้:
+- เพิ่มคู่มือสร้าง Supabase Project แบบทีละขั้นตอน
+- สอนหา Project URL และ anon public key
+- สอนรัน SQL draft
+- สอนใส่ค่า Environment Variables ใน Vercel
+- เพิ่มไฟล์ `src/config/supabaseSetupGuide.js`
+- ยังไม่เชื่อม Supabase จริงในโค้ด
+- ยังไม่ย้ายข้อมูล Demo Offline เดิม
+
+### เอกสารที่เพิ่ม
+- `docs/online-architecture/SUPABASE_SETUP_STEP_BY_STEP_v2.2.0.md`
+- `docs/online-architecture/SUPABASE_SAFETY_NOTES_v2.2.0.md`
+
+### ทดสอบฝั่งผม
+```bash
+npm install
+npm run build
+```
+
+### วิธีรันในเครื่องครูทิว
+```bash
+npm install
+npm run dev
+```
+
+### เวอร์ชันถัดไป
+**v2.2.1 — Supabase Client Wiring Prep**
+- เพิ่ม `@supabase/supabase-js`
+- เพิ่มไฟล์ `src/lib/supabaseClient.js`
+- ทดสอบ connect แบบปลอดภัย
+- ยังไม่ย้ายข้อมูลหลักทันที
+
+## v2.2.1 — Supabase Client Wiring Prep
+
+อัปเดตในเวอร์ชันนี้:
+- เพิ่ม `@supabase/supabase-js`
+- เพิ่มไฟล์ `src/lib/supabaseClient.js`
+- เพิ่มไฟล์ `src/components/SupabaseStatusPanel.jsx`
+- เพิ่มกล่องตรวจ Supabase ในหน้า Settings
+- อ่านค่า `VITE_SUPABASE_URL` และ `VITE_SUPABASE_ANON_KEY`
+- ทดสอบ query เบื้องต้นกับตาราง `classrooms`
+- ยังไม่ย้าย Gallery / Upload / Auth จริง
+
+### ทดสอบฝั่งผม
+```bash
+npm install
+npm run build
+```
+
+### วิธีรันในเครื่องครูทิว
+```bash
+npm install
+npm run dev
+```
+
+### วิธีอัปเดตขึ้น GitHub/Vercel
+1. Copy ไฟล์ v2.2.1 ทับ repo เดิม
+2. Summary: `wire supabase client prep v2.2.1`
+3. Commit to main
+4. Push origin
+5. รอ Vercel deploy อัตโนมัติ
+6. เปิดเว็บ → Login เป็นครู → Settings → ทดสอบเชื่อมต่อ Supabase
+
+### เวอร์ชันถัดไป
+**v2.2.2 — Supabase Seed Classrooms**
+- เพิ่มข้อมูลห้องเรียนจริงลง Supabase
+- เตรียม seed ม.3–ม.6
+- ทดสอบอ่าน classrooms จาก Supabase

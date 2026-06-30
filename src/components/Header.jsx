@@ -15,7 +15,7 @@ export default function Header({ onNavigate, soundOn, onToggleSound, currentUser
         <span className="brand-mark">WJD</span>
         <span>
           <strong>Digital Gallery</strong>
-          <small>v2.1.9 Login Real</small>
+          <small>v2.2.1 Supabase Wire</small>
         </span>
       </button>
 
