@@ -1,0 +1,109 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="760" viewBox="0 0 1800 760" shape-rendering="crispEdges">
+  <rect width="1800" height="760" fill="#071424"/>
+  <rect y="0" width="1800" height="170" fill="#0b1731"/>
+  <rect y="170" width="1800" height="390" fill="#4f3a63"/>
+  <rect y="560" width="1800" height="200" fill="#241b34"/>
+  <g opacity=".42">
+    <rect x="0" y="190" width="1800" height="8" fill="#7d5e86"/>
+    <rect x="0" y="282" width="1800" height="8" fill="#7d5e86"/>
+    <rect x="0" y="374" width="1800" height="8" fill="#7d5e86"/>
+    <rect x="0" y="466" width="1800" height="8" fill="#7d5e86"/>
+    <rect x="0" y="558" width="1800" height="8" fill="#141023"/>
+    <rect x="100" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="300" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="500" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="700" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="900" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="1100" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="1300" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="1500" y="170" width="7" height="390" fill="#7d5e86"/>
+    <rect x="1700" y="170" width="7" height="390" fill="#7d5e86"/>
+  </g>
+
+  <!-- skyline -->
+  <g opacity=".86">
+    <rect x="80" y="116" width="46" height="60" fill="#1d2b4f"/>
+    <rect x="92" y="92" width="22" height="24" fill="#1d2b4f"/>
+    <rect x="220" y="130" width="60" height="46" fill="#20335c"/>
+    <rect x="248" y="98" width="18" height="32" fill="#20335c"/>
+    <rect x="1410" y="126" width="62" height="50" fill="#21355d"/>
+    <rect x="1436" y="94" width="20" height="32" fill="#21355d"/>
+    <rect x="1600" y="104" width="74" height="72" fill="#1b2a4d"/>
+    <rect x="1630" y="74" width="18" height="30" fill="#1b2a4d"/>
+  </g>
+
+  <!-- stars / sparkles -->
+  <g fill="#f5c665" opacity=".76">
+    <rect x="350" y="78" width="5" height="5"/>
+    <rect x="640" y="96" width="5" height="5"/>
+    <rect x="1160" y="84" width="5" height="5"/>
+    <rect x="1516" y="80" width="5" height="5"/>
+    <rect x="1700" y="130" width="5" height="5"/>
+  </g>
+
+  <!-- side paintings -->
+  <g>
+    <rect x="34" y="236" width="84" height="150" fill="#10233d"/>
+    <rect x="44" y="246" width="64" height="130" fill="#c08b3f"/>
+    <rect x="52" y="254" width="48" height="114" fill="#163660"/>
+    <circle cx="76" cy="288" r="14" fill="#f3c665"/>
+    <rect x="1532" y="236" width="96" height="150" fill="#10233d"/>
+    <rect x="1542" y="246" width="76" height="130" fill="#c08b3f"/>
+    <rect x="1552" y="254" width="56" height="114" fill="#162d58"/>
+    <rect x="1578" y="294" width="22" height="44" fill="#f1b45d"/>
+  </g>
+
+  <!-- banners -->
+  <g>
+    <rect x="398" y="160" width="72" height="140" fill="#282345"/>
+    <path d="M398 300h72l-36 38z" fill="#282345"/>
+    <rect x="428" y="205" width="12" height="48" fill="#fff3d4"/>
+    <rect x="410" y="224" width="48" height="12" fill="#fff3d4"/>
+    <rect x="1326" y="160" width="72" height="140" fill="#2d214d"/>
+    <path d="M1326 300h72l-36 38z" fill="#2d214d"/>
+    <rect x="1356" y="205" width="12" height="48" fill="#fff3d4"/>
+    <rect x="1338" y="224" width="48" height="12" fill="#fff3d4"/>
+  </g>
+
+  <!-- lanterns -->
+  <g>
+    <rect x="54" y="144" width="36" height="54" fill="#ffd890"/>
+    <rect x="46" y="132" width="52" height="16" fill="#3c263a"/>
+    <rect x="58" y="198" width="28" height="16" fill="#3c263a"/>
+    <rect x="1680" y="144" width="36" height="54" fill="#ffd890"/>
+    <rect x="1672" y="132" width="52" height="16" fill="#3c263a"/>
+    <rect x="1684" y="198" width="28" height="16" fill="#3c263a"/>
+    <rect x="76" y="508" width="44" height="70" fill="#ffd890"/>
+    <rect x="66" y="492" width="64" height="20" fill="#3c263a"/>
+    <rect x="1664" y="508" width="44" height="70" fill="#ffd890"/>
+    <rect x="1654" y="492" width="64" height="20" fill="#3c263a"/>
+  </g>
+
+  <!-- plants and flowers -->
+  <g>
+    <rect x="122" y="622" width="92" height="34" fill="#5b3324"/>
+    <rect x="150" y="560" width="18" height="62" fill="#2f704a"/>
+    <rect x="176" y="540" width="20" height="82" fill="#3c8b5f"/>
+    <rect x="140" y="584" width="12" height="12" fill="#ff7da7"/>
+    <rect x="198" y="574" width="12" height="12" fill="#ff7da7"/>
+    <rect x="1530" y="622" width="92" height="34" fill="#5b3324"/>
+    <rect x="1560" y="560" width="18" height="62" fill="#2f704a"/>
+    <rect x="1588" y="540" width="20" height="82" fill="#3c8b5f"/>
+    <rect x="1544" y="584" width="12" height="12" fill="#ff7da7"/>
+    <rect x="1610" y="574" width="12" height="12" fill="#ff7da7"/>
+  </g>
+
+  <!-- floor pixels -->
+  <g opacity=".42">
+    <rect x="0" y="650" width="1800" height="4" fill="#4e3757"/>
+    <rect x="0" y="704" width="1800" height="4" fill="#4e3757"/>
+    <rect x="160" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="360" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="560" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="760" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="960" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="1160" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="1360" y="560" width="4" height="200" fill="#4e3757"/>
+    <rect x="1560" y="560" width="4" height="200" fill="#4e3757"/>
+  </g>
+</svg>

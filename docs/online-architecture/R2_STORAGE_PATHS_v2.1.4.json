@@ -1,0 +1,24 @@
+{
+  "version": "2.1.4",
+  "bucket": "wjd-digital-gallery",
+  "paths": {
+    "artworks": "/artworks/{academicYear}/{gradeId}/{classroomId}/{studentId}/{artworkId}.webp",
+    "avatars": "/avatars/{studentId}/avatar.webp",
+    "rooms": "/rooms/{academicYear}/{studentId}/cover.webp",
+    "portfolio": "/portfolio/{academicYear}/{classroomId}/{studentId}/portfolio.pdf",
+    "signature": "/system/signatures/atsiri-signature.png",
+    "shopItems": "/system/shop/items/{itemId}.webp",
+    "roomLayouts": "/system/room-layouts/{layoutId}.webp",
+    "badges": "/system/badges/{badgeId}.webp",
+    "archive": "/archive/{graduationYear}/{classroomId}/{studentId}/"
+  },
+  "imagePolicy": {
+    "format": "webp",
+    "maxWidth": 1600,
+    "targetKB": [
+      400,
+      500
+    ],
+    "specialMaxKB": 700
+  }
+}
