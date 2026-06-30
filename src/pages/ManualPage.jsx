@@ -82,7 +82,7 @@ export default function ManualPage({ onNavigate }) {
 
         <div className="manual-hero-grid-v2019">
           <div>
-            <span className="kicker">USER MANUAL v2.1.6</span>
+            <span className="kicker">USER MANUAL v2.1.9</span>
             <h1>คู่มือใช้งาน WJD Digital Gallery</h1>
             <p>
               คู่มือสั้นสำหรับนักเรียนและครู เพื่อให้เริ่มใช้งาน Demo ได้ง่าย

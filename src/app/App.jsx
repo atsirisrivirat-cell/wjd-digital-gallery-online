@@ -299,17 +299,21 @@ export default function App() {
     setAvatarState(data.avatarState ?? {});
   }
 
+  const isLoginPage = route.page === "login";
+
   return (
-    <div className={`app-shell ${route.page === "home" ? "route-home-v2023" : ""}`}>
-      <Header
-        avatarState={avatarState}
-        onNavigate={navigate}
-        soundOn={soundOn}
-        onToggleSound={toggleSound}
-        currentUser={currentUser}
-        onToggleRole={toggleRole}
-        onLogout={logoutDemo}
-      />
+    <div className={`app-shell ${route.page === "home" ? "route-home-v2023" : ""} ${isLoginPage ? "route-login-v217" : ""}`}>
+      {!isLoginPage && (
+        <Header
+          avatarState={avatarState}
+          onNavigate={navigate}
+          soundOn={soundOn}
+          onToggleSound={toggleSound}
+          currentUser={currentUser}
+          onToggleRole={toggleRole}
+          onLogout={logoutDemo}
+        />
+      )}
 
       {route.page === "login" && <LoginPage onLogin={loginDemo} onNavigate={navigate} />}
       {route.page === "home" && <HomePage onNavigate={navigate} />}

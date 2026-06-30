@@ -1,7 +1,7 @@
 {
   "name": "wjd-digital-gallery-v2",
   "private": true,
-  "version": "2.1.6",
+  "version": "2.1.9",
   "type": "module",
   "scripts": {
     "dev": "vite",

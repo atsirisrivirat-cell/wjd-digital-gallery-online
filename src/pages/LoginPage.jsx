@@ -5,7 +5,7 @@ const loginRoles = [
     id: "student",
     icon: "🧑‍🎨",
     title: "นักเรียน",
-    subtitle: "ดูผลงาน อัปโหลด Demo แต่งห้อง และสร้าง Portfolio",
+    subtitle: "อัปโหลดผลงาน จัดห้อง และสร้าง Portfolio",
     name: "นักเรียนตัวอย่าง",
     studentId: "s1",
   },
@@ -13,7 +13,7 @@ const loginRoles = [
     id: "teacher",
     icon: "👨‍🏫",
     title: "ครู",
-    subtitle: "ดู Dashboard จัดการนักเรียน ผลงาน แต้ม และ Backup",
+    subtitle: "ตรวจผลงาน จัดการนักเรียน และสำรองข้อมูล",
     name: "ครูทิว",
     studentId: "teacher",
   },
@@ -21,7 +21,7 @@ const loginRoles = [
     id: "viewer",
     icon: "👁️",
     title: "ผู้ชม",
-    subtitle: "ดูแกลเลอรี่และห้องศิลปินเท่านั้น เหมาะกับงานจัดแสดง",
+    subtitle: "ชมแกลเลอรี่ผลงานนักเรียน",
     name: "ผู้ชมแกลเลอรี่",
     studentId: "viewer",
   },
@@ -40,51 +40,63 @@ export default function LoginPage({ onLogin, onNavigate }) {
     });
   }
 
+  function enterAsViewer() {
+    const viewer = loginRoles.find((role) => role.id === "viewer");
+    onLogin?.({
+      role: "viewer",
+      studentId: viewer.studentId,
+      name: viewer.name,
+    });
+  }
+
   return (
-    <main className="page login-page-v211">
-      <section className="login-hero-v211">
-        <div className="login-badge-v211">WJD DIGITAL GALLERY · LOGIN DEMO</div>
-        <h1>เข้าสู่ระบบแกลเลอรี่</h1>
-        <p>
-          เวอร์ชันนี้เป็นหน้า Login แบบ Demo เพื่อเตรียมฐานก่อนเชื่อม Supabase Auth จริง
-          ใน Phase Online
-        </p>
+    <main className="login-standalone-v217" aria-label="หน้าเข้าสู่ระบบ WJD Digital Gallery">
+      <div className="login-bg-overlay-v217" aria-hidden="true" />
+
+      <section className="login-brand-v217">
+        <div className="login-brand-mark-v217">WJD</div>
+        <div>
+          <strong>WJD DIGITAL GALLERY</strong>
+          <small>LOGIN DEMO · PHASE ONLINE</small>
+        </div>
       </section>
 
-      <form className="login-panel-v211" onSubmit={submitLogin}>
-        <div className="login-role-grid-v211">
+      <form className="login-card-v217" onSubmit={submitLogin}>
+        <div className="login-kicker-v217">WJD DIGITAL GALLERY • LOGIN DEMO</div>
+        <h1>เข้าสู่ระบบแกลเลอรี่</h1>
+        <p className="login-subtitle-v217">
+          เลือกบทบาทก่อนเข้าสู่ระบบ เพื่อเตรียมโครงสร้างสิทธิ์ผู้ใช้ก่อนเชื่อม Supabase Auth จริง
+        </p>
+
+        <div className="login-role-grid-v217">
           {loginRoles.map((role) => (
             <button
               key={role.id}
               type="button"
-              className={`login-role-card-v211 ${selectedRole === role.id ? "active" : ""}`}
+              className={`login-role-card-v217 ${selectedRole === role.id ? "active" : ""}`}
               onClick={() => setSelectedRole(role.id)}
             >
-              <span className="login-role-icon-v211">{role.icon}</span>
+              <span className="login-role-icon-v217">{role.icon}</span>
               <strong>{role.title}</strong>
               <small>{role.subtitle}</small>
             </button>
           ))}
         </div>
 
-        <div className="login-summary-v211">
-          <span>{selected.icon}</span>
+        <div className="login-summary-v217">
+          <span className="login-shield-v217">✅</span>
           <div>
             <strong>กำลังเข้าสู่ระบบในบทบาท: {selected.title}</strong>
             <small>ชื่อ Demo: {selected.name}</small>
           </div>
         </div>
 
-        <div className="login-actions-v211">
-          <button type="submit" className="primary-action-v211">เข้าสู่ระบบ Demo</button>
-          <button type="button" className="secondary-action-v211" onClick={() => onNavigate?.({ page: "home" })}>
-            เข้าหน้าแรกโดยไม่เลือกบทบาท
-          </button>
+        <div className="login-actions-v217">
+          <button type="submit" className="login-primary-v217">เข้าสู่ระบบ Demo</button>
+          <button type="button" className="login-secondary-v217" onClick={enterAsViewer}>เข้าชมแบบผู้เยี่ยมชม</button>
         </div>
 
-        <p className="login-note-v211">
-          หมายเหตุ: ยังไม่ใช้รหัสผ่านจริง ยังไม่เชื่อม Supabase Auth และยังไม่เก็บข้อมูลผู้ใช้บน Cloud
-        </p>
+        <div className="login-footer-note-v217">หน้าเข้าสู่ระบบต้นแบบสำหรับ Phase Online</div>
       </form>
     </main>
   );

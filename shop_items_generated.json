@@ -1,0 +1,282 @@
+[
+  {
+    "id": "desk-wood",
+    "name": "โต๊ะเขียนงานไม้",
+    "category": "เฟอร์นิเจอร์",
+    "price": 18,
+    "description": "โต๊ะไม้พร้อมชั้นวางอุปกรณ์ศิลปะ",
+    "image": "/assets/shop/items/desk-wood.png"
+  },
+  {
+    "id": "chair-wood",
+    "name": "เก้าอี้ไม้",
+    "category": "เฟอร์นิเจอร์",
+    "price": 10,
+    "description": "เก้าอี้ไม้เรียบง่ายเข้ากับห้องศิลป์",
+    "image": "/assets/shop/items/chair-wood.png"
+  },
+  {
+    "id": "rug-cream",
+    "name": "พรมครีม",
+    "category": "ต้นไม้และของพื้น",
+    "price": 12,
+    "description": "พรมสีอ่อนช่วยให้มุมแสดงงานดูอบอุ่น",
+    "image": "/assets/shop/items/rug-cream.png"
+  },
+  {
+    "id": "bookshelf-wood",
+    "name": "ตู้หนังสือไม้",
+    "category": "เฟอร์นิเจอร์",
+    "price": 22,
+    "description": "ตู้ไม้สำหรับวางหนังสือและของสะสม",
+    "image": "/assets/shop/items/bookshelf-wood.png"
+  },
+  {
+    "id": "easel-stand",
+    "name": "ขาตั้งผ้าใบ",
+    "category": "เฟอร์นิเจอร์",
+    "price": 16,
+    "description": "ขาตั้งวาดภาพสำหรับมุมศิลปิน",
+    "image": "/assets/shop/items/easel-stand.png"
+  },
+  {
+    "id": "round-table",
+    "name": "โต๊ะกลมคลาสสิก",
+    "category": "เฟอร์นิเจอร์",
+    "price": 14,
+    "description": "โต๊ะเล็กสำหรับวางของตกแต่ง",
+    "image": "/assets/shop/items/round-table.png"
+  },
+  {
+    "id": "floor-lamp",
+    "name": "โคมไฟตั้งพื้น",
+    "category": "ต้นไม้และของพื้น",
+    "price": 15,
+    "description": "โคมไฟเพิ่มแสงอบอุ่นให้ห้อง",
+    "image": "/assets/shop/items/floor-lamp.png"
+  },
+  {
+    "id": "sofa-cream",
+    "name": "โซฟาครีม",
+    "category": "เฟอร์นิเจอร์",
+    "price": 24,
+    "description": "โซฟานั่งพักในมุมชมผลงาน",
+    "image": "/assets/shop/items/sofa-cream.png"
+  },
+  {
+    "id": "beanbag-green",
+    "name": "เบาะถั่วเขียว",
+    "category": "เฟอร์นิเจอร์",
+    "price": 14,
+    "description": "เบาะนุ่มสำหรับมุมนั่งเล่น",
+    "image": "/assets/shop/items/beanbag-green.png"
+  },
+  {
+    "id": "cushion-orange",
+    "name": "หมอนอิงส้ม",
+    "category": "ต้นไม้และของพื้น",
+    "price": 8,
+    "description": "หมอนอิงเพิ่มสีสันให้ห้อง",
+    "image": "/assets/shop/items/cushion-orange.png"
+  },
+  {
+    "id": "cabinet-walnut",
+    "name": "ตู้เก็บของวอลนัท",
+    "category": "เฟอร์นิเจอร์",
+    "price": 20,
+    "description": "ตู้เก็บอุปกรณ์ศิลป์อย่างเป็นระเบียบ",
+    "image": "/assets/shop/items/cabinet-walnut.png"
+  },
+  {
+    "id": "curtain-cream",
+    "name": "ม่านครีม",
+    "category": "ของแขวนผนัง",
+    "price": 12,
+    "description": "ม่านสีครีมช่วยให้ห้องดูนุ่มนวล",
+    "image": "/assets/shop/items/curtain-cream.png"
+  },
+  {
+    "id": "window-arch",
+    "name": "หน้าต่างโค้ง",
+    "category": "ของแขวนผนัง",
+    "price": 18,
+    "description": "หน้าต่างโค้งแต่งฉากห้องให้ดูโปร่ง",
+    "image": "/assets/shop/items/window-arch.png"
+  },
+  {
+    "id": "pendant-lamp-green",
+    "name": "โคมไฟแขวนเขียว",
+    "category": "ของแขวนผนัง",
+    "price": 15,
+    "description": "โคมไฟแขวนสไตล์วินเทจ",
+    "image": "/assets/shop/items/pendant-lamp-green.png"
+  },
+  {
+    "id": "plant-large",
+    "name": "กระถางใบใหญ่",
+    "category": "ต้นไม้และของพื้น",
+    "price": 9,
+    "description": "ต้นไม้ใบใหญ่สร้างมุมสดชื่น",
+    "image": "/assets/shop/items/plant-large.png"
+  },
+  {
+    "id": "cactus-small",
+    "name": "แคคตัสจิ๋ว",
+    "category": "ต้นไม้และของพื้น",
+    "price": 6,
+    "description": "ต้นกระบองเพชรขนาดพกพา",
+    "image": "/assets/shop/items/cactus-small.png"
+  },
+  {
+    "id": "vase-blue-flowers",
+    "name": "แจกันดอกไม้ฟ้า",
+    "category": "ต้นไม้และของพื้น",
+    "price": 11,
+    "description": "แจกันดอกไม้เพิ่มความละมุน",
+    "image": "/assets/shop/items/vase-blue-flowers.png"
+  },
+  {
+    "id": "hanging-plant",
+    "name": "กระถางแขวนเลื้อย",
+    "category": "ของแขวนผนัง",
+    "price": 10,
+    "description": "ไม้แขวนเพิ่มความมีชีวิตชีวา",
+    "image": "/assets/shop/items/hanging-plant.png"
+  },
+  {
+    "id": "fern-fresh",
+    "name": "เฟิร์นใบสด",
+    "category": "ต้นไม้และของพื้น",
+    "price": 9,
+    "description": "เฟิร์นกระถางสำหรับมุมพักสายตา",
+    "image": "/assets/shop/items/fern-fresh.png"
+  },
+  {
+    "id": "succulent-set",
+    "name": "ชุดไม้อวบน้ำ",
+    "category": "ต้นไม้และของพื้น",
+    "price": 8,
+    "description": "เซตไม้อวบน้ำจิ๋วสามกระถาง",
+    "image": "/assets/shop/items/succulent-set.png"
+  },
+  {
+    "id": "lantern-glow",
+    "name": "โคมไฟตะเกียง",
+    "category": "ต้นไม้และของพื้น",
+    "price": 13,
+    "description": "ตะเกียงวางพื้นให้แสงอุ่น",
+    "image": "/assets/shop/items/lantern-glow.png"
+  },
+  {
+    "id": "trophy-gold",
+    "name": "ถ้วยรางวัลทอง",
+    "category": "ของรางวัล",
+    "price": 20,
+    "description": "ถ้วยรางวัลสำหรับโชว์ความภูมิใจ",
+    "image": "/assets/shop/items/trophy-gold.png"
+  },
+  {
+    "id": "statue-art",
+    "name": "รูปปั้นศิลป์",
+    "category": "ของรางวัล",
+    "price": 18,
+    "description": "รูปปั้นสไตล์พิพิธภัณฑ์สำหรับมุมคลาสสิก",
+    "image": "/assets/shop/items/statue-art.png"
+  },
+  {
+    "id": "gift-box-set",
+    "name": "กล่องของขวัญชุดใหญ่",
+    "category": "ของขวัญ",
+    "price": 14,
+    "description": "กล่องของขวัญสำหรับส่งต่อกำลังใจ",
+    "image": "/assets/shop/items/gift-box-set.png"
+  },
+  {
+    "id": "cat-doll",
+    "name": "ตุ๊กตาแมวน้อย",
+    "category": "ของตกแต่งพิเศษ",
+    "price": 12,
+    "description": "ตุ๊กตาแมวเพิ่มความน่ารักให้ห้อง",
+    "image": "/assets/shop/items/cat-doll.png"
+  },
+  {
+    "id": "star-lamp",
+    "name": "โคมดาว",
+    "category": "ของตกแต่งพิเศษ",
+    "price": 16,
+    "description": "โคมไฟรูปดาวสว่างสดใส",
+    "image": "/assets/shop/items/star-lamp.png"
+  },
+  {
+    "id": "crystal-rainbow",
+    "name": "คริสตัลสีรุ้ง",
+    "category": "ของตกแต่งพิเศษ",
+    "price": 17,
+    "description": "คริสตัลเปล่งประกายเหมาะกับห้องแฟนตาซี",
+    "image": "/assets/shop/items/crystal-rainbow.png"
+  },
+  {
+    "id": "art-brush-kit",
+    "name": "ชุดพู่กันศิลป์",
+    "category": "ของรางวัล",
+    "price": 10,
+    "description": "ชุดพู่กันและจานสีวางประดับ",
+    "image": "/assets/shop/items/art-brush-kit.png"
+  },
+  {
+    "id": "painting-meadow",
+    "name": "ภาพทุ่งหญ้า",
+    "category": "ของแขวนผนัง",
+    "price": 16,
+    "description": "ภาพวิวธรรมชาติกรอบไม้",
+    "image": "/assets/shop/items/painting-meadow.png"
+  },
+  {
+    "id": "painting-galaxy",
+    "name": "ภาพทางช้างเผือก",
+    "category": "ของแขวนผนัง",
+    "price": 16,
+    "description": "ภาพท้องฟ้ายามคืนเพิ่มบรรยากาศ",
+    "image": "/assets/shop/items/painting-galaxy.png"
+  },
+  {
+    "id": "shelf-books",
+    "name": "ชั้นหนังสือแขวน",
+    "category": "ของแขวนผนัง",
+    "price": 12,
+    "description": "ชั้นวางหนังสือและกระถางเล็ก",
+    "image": "/assets/shop/items/shelf-books.png"
+  },
+  {
+    "id": "pinboard-notes",
+    "name": "กระดานบอร์ด",
+    "category": "ของแขวนผนัง",
+    "price": 12,
+    "description": "กระดานติดโน้ตสำหรับมุมแรงบันดาลใจ",
+    "image": "/assets/shop/items/pinboard-notes.png"
+  },
+  {
+    "id": "banner-botany",
+    "name": "ผ้าธงลายพฤกษา",
+    "category": "ของแขวนผนัง",
+    "price": 10,
+    "description": "ผ้าธงลายใบไม้โทนอบอุ่น",
+    "image": "/assets/shop/items/banner-botany.png"
+  },
+  {
+    "id": "wall-clock",
+    "name": "นาฬิกาแขวน",
+    "category": "ของแขวนผนัง",
+    "price": 11,
+    "description": "นาฬิกาคลาสสิกเข้ากับห้องศิลป์",
+    "image": "/assets/shop/items/wall-clock.png"
+  },
+  {
+    "id": "banner-art-room",
+    "name": "ธงห้องศิลป์",
+    "category": "ของแขวนผนัง",
+    "price": 14,
+    "description": "ธงตกแต่งสีน้ำเงินทองสำหรับห้องศิลป์",
+    "image": "/assets/shop/items/banner-art-room.png"
+  }
+]

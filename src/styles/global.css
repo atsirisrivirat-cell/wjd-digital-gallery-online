@@ -20082,3 +20082,357 @@ body{
     padding:6px !important;
   }
 }
+
+/* =========================================================
+   v2.1.7 — Login Standalone Pixel Background
+   หน้า Login แยกเดี่ยว ไม่มี Header เมนูหลัก ใช้พื้นหลัง Pixel Art
+   ========================================================= */
+
+.route-login-v217{
+  min-height:100vh !important;
+  background:#081827 !important;
+}
+
+.login-standalone-v217{
+  position:relative !important;
+  min-height:100vh !important;
+  overflow:hidden !important;
+  display:grid !important;
+  align-items:center !important;
+  padding:96px 7vw 56px !important;
+  background:
+    linear-gradient(90deg, rgba(5,14,26,.82) 0%, rgba(5,14,26,.48) 38%, rgba(5,14,26,.28) 100%),
+    url("/assets/login/login-pixel-gallery-bg-v217.png") center center / cover no-repeat !important;
+}
+
+.login-bg-overlay-v217{
+  position:absolute !important;
+  inset:0 !important;
+  background:
+    radial-gradient(circle at 31% 44%, rgba(255,241,199,.18), transparent 34%),
+    linear-gradient(180deg, rgba(5,14,26,.18), rgba(5,14,26,.34)) !important;
+  pointer-events:none !important;
+}
+
+.login-brand-v217{
+  position:absolute !important;
+  top:34px !important;
+  left:7vw !important;
+  z-index:2 !important;
+  display:flex !important;
+  align-items:center !important;
+  gap:14px !important;
+  color:#ffe69a !important;
+  text-shadow:0 3px 14px rgba(0,0,0,.55) !important;
+  letter-spacing:.12em !important;
+}
+
+.login-brand-mark-v217{
+  width:72px !important;
+  height:58px !important;
+  border-radius:18px !important;
+  display:grid !important;
+  place-items:center !important;
+  background:linear-gradient(135deg, #ffe89b, #f3bc4a) !important;
+  color:#10243a !important;
+  font-size:22px !important;
+  font-weight:1000 !important;
+  box-shadow:0 12px 36px rgba(0,0,0,.36), inset 0 0 0 2px rgba(255,255,255,.36) !important;
+}
+
+.login-brand-v217 strong,
+.login-brand-v217 small{
+  display:block !important;
+  font-weight:1000 !important;
+}
+
+.login-brand-v217 strong{
+  font-size:18px !important;
+}
+
+.login-brand-v217 small{
+  margin-top:3px !important;
+  font-size:12px !important;
+  color:#ffeec1 !important;
+}
+
+.login-card-v217{
+  position:relative !important;
+  z-index:1 !important;
+  width:min(850px, 92vw) !important;
+  margin:0 !important;
+  padding:34px 42px 30px !important;
+  border-radius:30px !important;
+  border:4px solid rgba(222,164,55,.95) !important;
+  background:
+    linear-gradient(180deg, rgba(255,250,232,.96), rgba(255,248,225,.92)) !important;
+  box-shadow:
+    0 26px 80px rgba(0,0,0,.42),
+    0 0 0 8px rgba(9,28,47,.28),
+    inset 0 0 0 2px rgba(255,255,255,.7) !important;
+  color:#132b44 !important;
+  text-align:center !important;
+}
+
+.login-kicker-v217{
+  display:inline-flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  margin-bottom:14px !important;
+  padding:8px 18px !important;
+  border-radius:999px !important;
+  background:#10243a !important;
+  color:#ffe69a !important;
+  font-size:13px !important;
+  font-weight:1000 !important;
+  letter-spacing:.08em !important;
+}
+
+.login-card-v217 h1{
+  margin:0 0 8px !important;
+  color:#142b44 !important;
+  font-size:clamp(42px, 5vw, 68px) !important;
+  line-height:1 !important;
+  font-weight:1000 !important;
+  letter-spacing:-.04em !important;
+}
+
+.login-subtitle-v217{
+  margin:0 auto 24px !important;
+  max-width:720px !important;
+  color:#314c66 !important;
+  font-size:17px !important;
+  font-weight:850 !important;
+  line-height:1.55 !important;
+}
+
+.login-role-grid-v217{
+  display:grid !important;
+  grid-template-columns:repeat(3, minmax(0, 1fr)) !important;
+  gap:16px !important;
+  margin:0 0 20px !important;
+}
+
+.login-role-card-v217{
+  min-height:166px !important;
+  border-radius:20px !important;
+  border:3px solid #d6dfeb !important;
+  background:linear-gradient(180deg, rgba(255,255,255,.88), rgba(246,249,255,.84)) !important;
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:center !important;
+  justify-content:center !important;
+  gap:8px !important;
+  padding:18px !important;
+  color:#142b44 !important;
+  cursor:pointer !important;
+  transition:transform .15s ease, border-color .15s ease, box-shadow .15s ease, background .15s ease !important;
+}
+
+.login-role-card-v217:hover,
+.login-role-card-v217.active{
+  transform:translateY(-3px) !important;
+  border-color:#d39b28 !important;
+  background:linear-gradient(180deg, #fff7d9, #fffdf4) !important;
+  box-shadow:0 10px 0 rgba(211,155,40,.22), 0 16px 36px rgba(19,43,68,.14) !important;
+}
+
+.login-role-icon-v217{
+  font-size:42px !important;
+  line-height:1 !important;
+  filter:drop-shadow(0 4px 10px rgba(0,0,0,.16)) !important;
+}
+
+.login-role-card-v217 strong{
+  font-size:24px !important;
+  font-weight:1000 !important;
+}
+
+.login-role-card-v217 small{
+  max-width:190px !important;
+  color:#40576d !important;
+  font-size:13px !important;
+  font-weight:850 !important;
+  line-height:1.42 !important;
+}
+
+.login-summary-v217{
+  display:flex !important;
+  align-items:center !important;
+  gap:14px !important;
+  text-align:left !important;
+  margin:0 0 20px !important;
+  padding:14px 18px !important;
+  border:2px solid #7eb482 !important;
+  border-radius:18px !important;
+  background:rgba(238,250,236,.86) !important;
+  color:#173049 !important;
+}
+
+.login-shield-v217{
+  width:44px !important;
+  height:44px !important;
+  display:grid !important;
+  place-items:center !important;
+  border-radius:14px !important;
+  background:#e7f7df !important;
+  border:2px solid #8fca7c !important;
+  font-size:22px !important;
+}
+
+.login-summary-v217 strong,
+.login-summary-v217 small{
+  display:block !important;
+  font-weight:950 !important;
+}
+
+.login-summary-v217 small{
+  margin-top:4px !important;
+  color:#486275 !important;
+  font-size:13px !important;
+}
+
+.login-actions-v217{
+  display:grid !important;
+  grid-template-columns:1.15fr 1fr !important;
+  gap:14px !important;
+  margin-bottom:18px !important;
+}
+
+.login-primary-v217,
+.login-secondary-v217{
+  min-height:58px !important;
+  border-radius:16px !important;
+  font-size:18px !important;
+  font-weight:1000 !important;
+  cursor:pointer !important;
+}
+
+.login-primary-v217{
+  border:3px solid #bf8a24 !important;
+  background:linear-gradient(180deg, #ffe28b, #efb742) !important;
+  color:#10243a !important;
+  box-shadow:0 6px 0 rgba(123,83,17,.28) !important;
+}
+
+.login-secondary-v217{
+  border:3px solid #10243a !important;
+  background:rgba(255,255,255,.55) !important;
+  color:#10243a !important;
+}
+
+.login-footer-note-v217{
+  color:#52677b !important;
+  font-weight:900 !important;
+  font-size:14px !important;
+}
+
+@media (max-width: 980px){
+  .login-standalone-v217{
+    padding:110px 24px 42px !important;
+    align-items:start !important;
+  }
+
+  .login-brand-v217{
+    left:24px !important;
+  }
+
+  .login-card-v217{
+    width:100% !important;
+    padding:28px 22px !important;
+  }
+
+  .login-role-grid-v217,
+  .login-actions-v217{
+    grid-template-columns:1fr !important;
+  }
+}
+
+/* =========================================================
+   v2.1.8 — Login Center + Logout Contrast Hotfix
+   แก้จากภาพทดสอบ: Login card ต้องอยู่กลางจอ และปุ่ม "ออก" ขวาบนต้องอ่านชัด
+   ========================================================= */
+
+/* หน้า Login: ให้กล่องเข้าสู่ระบบอยู่กึ่งกลางจริงในจอ PC */
+.login-standalone-v217{
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+  min-height:100vh !important;
+  padding:96px 32px 56px !important;
+  background-position:center center !important;
+}
+
+.login-card-v217{
+  margin:0 auto !important;
+  transform:none !important;
+}
+
+/* คงโลโก้ไว้ซ้ายบน แต่ไม่ดัน layout หลัก */
+.login-brand-v217{
+  top:38px !important;
+  left:7vw !important;
+}
+
+/* Header หลังเข้าสู่ระบบ: ปรับปุ่มออกให้ชัดและกลมกลืนกับแถบเมนู */
+.app-header .logout-v211,
+.logout-v211{
+  border:2px solid rgba(255,226,156,.72) !important;
+  background:linear-gradient(180deg, #ffe9a8, #f2bd4d) !important;
+  color:#10243a !important;
+  font-weight:1000 !important;
+  text-shadow:none !important;
+  box-shadow:0 3px 0 rgba(109,74,18,.35) !important;
+  min-width:42px !important;
+}
+
+/* กันปุ่มออกถูกบีบจนตัวหนังสือสีจาง */
+.app-header .header-tools-v205 .logout-v211,
+.app-header .header-tools-v2053 .logout-v211{
+  padding:7px 10px !important;
+  opacity:1 !important;
+}
+
+/* จอ PC กว้างมาก ให้ card อยู่กลางแนวนอน ไม่ชิดซ้าย */
+@media (min-width: 1200px){
+  .login-standalone-v217{
+    padding-left:32px !important;
+    padding-right:32px !important;
+  }
+
+  .login-card-v217{
+    width:min(860px, 44vw) !important;
+    min-width:760px !important;
+  }
+}
+
+/* จอกลาง/เล็กใช้เต็มพื้นที่เหมือนเดิม */
+@media (max-width: 980px){
+  .login-standalone-v217{
+    justify-content:center !important;
+    align-items:flex-start !important;
+    padding:110px 24px 42px !important;
+  }
+
+  .login-card-v217{
+    min-width:0 !important;
+    width:100% !important;
+  }
+}
+
+/* =========================================================
+   v2.1.9 — Login Header Hide Real Fix
+   แก้จริง: หน้า Login ต้องไม่มี Header/แท็บเมนูหลัก
+   ========================================================= */
+
+.route-login-v217 > .app-header{
+  display:none !important;
+}
+
+.route-login-v217{
+  padding-top:0 !important;
+}
+
+.route-login-v217 .login-standalone-v217{
+  min-height:100vh !important;
+}

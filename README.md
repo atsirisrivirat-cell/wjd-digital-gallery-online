@@ -1932,3 +1932,104 @@ npm run dev
 - สอนรัน SQL draft
 - สอนหา Project URL และ anon key
 - สอนใส่ค่าใน Vercel Environment Variables
+
+## v2.1.7 — Login Standalone Pixel BG
+
+อัปเดตในเวอร์ชันนี้:
+- แยกหน้า Login ออกจาก Header เมนูหลัก
+- หน้า Login ไม่แสดงแท็บเมนูด้านบนทั้งหมด
+- ใส่ภาพพื้นหลัง Pixel Art Gallery ที่ครูทิวแนบมา
+- เพิ่มไฟล์ `public/assets/login/login-pixel-gallery-bg-v217.png`
+- ปรับหน้าตา Login ให้เป็นหน้าเข้าสู่ระบบจริงมากขึ้น
+- ปุ่มออกจากระบบพากลับหน้า Login
+- ยังไม่เชื่อม Supabase Auth จริง
+
+### เอกสารที่เพิ่ม
+- `docs/online-architecture/LOGIN_STANDALONE_PIXEL_BG_v2.1.7.md`
+
+### ทดสอบฝั่งผม
+```bash
+npm install
+npm run build
+```
+
+### วิธีรันในเครื่องครูทิว
+```bash
+npm install
+npm run dev
+```
+
+### เวอร์ชันถัดไป
+**v2.1.8 — Supabase Setup Step-by-Step Guide**
+- สอนสมัคร/สร้าง Supabase Project แบบคุยกัน
+- สอนรัน SQL draft
+- สอนหา Project URL และ anon key
+- สอนใส่ค่าใน Vercel Environment Variables
+
+## v2.1.8 — Login Center + Logout Contrast Hotfix
+
+อัปเดตในเวอร์ชันนี้:
+- จัด Login card ให้อยู่กลางจอ PC
+- แก้ปุ่ม “ออก” มุมขวาบนให้อ่านชัด ไม่กลืนกับพื้นหลัง
+- ไม่แก้ระบบ Login / Auth
+- ไม่แก้หน้าอื่น
+- เพิ่มไฟล์ `docs/online-architecture/LOGIN_CENTER_LOGOUT_CONTRAST_HOTFIX_v2.1.8.md`
+
+### ทดสอบฝั่งผม
+```bash
+npm install
+npm run build
+```
+
+### วิธีรันในเครื่องครูทิว
+```bash
+npm install
+npm run dev
+```
+
+### วิธีอัปเดตขึ้น GitHub/Vercel
+1. Copy ไฟล์ v2.1.8 ทับ repo เดิม
+2. Summary: `fix login center and logout contrast v2.1.8`
+3. Commit to main
+4. Push origin
+5. รอ Vercel deploy อัตโนมัติ
+
+### เวอร์ชันถัดไป
+**v2.1.9 — Supabase Setup Step-by-Step Guide**
+- สอนสร้าง Supabase Project แบบคุยกัน
+- สอนรัน SQL draft
+- สอนหา Project URL และ anon key
+
+## v2.1.9 — Login Header Hide Real Fix
+
+อัปเดตในเวอร์ชันนี้:
+- แก้จริงให้หน้า Login ไม่แสดง Header / แท็บเมนูหลักด้านบน
+- แก้ที่ `src/app/App.jsx` โดยไม่ render `<Header />` เมื่อ `route.page === "login"`
+- เพิ่ม CSS fallback ซ่อน Header ถ้าอยู่ในหน้า Login
+- คง Login card กลางจอและพื้นหลัง Pixel Art เดิม
+- ไม่แก้หน้าหลัง Login
+
+### ทดสอบฝั่งผม
+```bash
+npm install
+npm run build
+```
+
+### วิธีรันในเครื่องครูทิว
+```bash
+npm install
+npm run dev
+```
+
+### วิธีอัปเดตขึ้น GitHub/Vercel
+1. Copy ไฟล์ v2.1.9 ทับ repo เดิม
+2. Summary: `fix login hide header v2.1.9`
+3. Commit to main
+4. Push origin
+5. รอ Vercel deploy อัตโนมัติ
+
+### เวอร์ชันถัดไป
+**v2.2.0 — Supabase Setup Step-by-Step Guide**
+- สอนสร้าง Supabase Project แบบคุยกัน
+- สอนรัน SQL draft
+- สอนหา Project URL และ anon key
